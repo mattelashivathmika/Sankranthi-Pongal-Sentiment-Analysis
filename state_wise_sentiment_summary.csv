@@ -1,0 +1,6 @@
+﻿state,total_articles,successful_analyses,failed_analyses,festival_relevant_articles,business_positive,business_negative,business_neutral,business_mixed,business_insufficient_evidence,public_positive,public_negative,public_neutral,public_mixed,public_insufficient_evidence,relevance_high,relevance_medium,relevance_low,relevance_not_relevant,relevance_insufficient_evidence
+Andhra Pradesh,14,14,0,8,8,1,2,0,3,3,0,1,0,10,8,0,1,5,0
+Telangana,15,15,0,5,1,3,5,0,6,0,3,0,0,12,4,1,1,9,0
+Tamil Nadu,14,14,0,10,5,1,4,1,3,3,0,0,0,11,10,0,2,2,0
+Kerala,4,4,0,0,0,0,0,0,4,0,0,0,0,4,0,0,0,4,0
+Karnataka,5,5,0,2,1,0,1,0,3,0,0,1,0,4,1,1,1,2,0

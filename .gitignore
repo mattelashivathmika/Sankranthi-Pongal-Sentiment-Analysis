@@ -1,0 +1,22 @@
+
+# Python environment
+venv/
+sankranti_env/
+__pycache__/
+*.pyc
+
+# Secret API keys
+.env
+.env.*
+!.env.example
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+# Testing scripts
+test_*.py
+simple_tut.py

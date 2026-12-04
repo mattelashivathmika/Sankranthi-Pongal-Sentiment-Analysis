@@ -1,0 +1,236 @@
+{
+    "Andhra Pradesh": {
+        "total_articles": 14,
+        "successful_analyses": 14,
+        "failed_analyses": 0,
+        "festival_relevance": {
+            "High": 8,
+            "Medium": 0,
+            "Low": 1,
+            "Not Relevant": 5,
+            "Insufficient Evidence": 0
+        },
+        "business_sentiment": {
+            "Positive": 8,
+            "Negative": 1,
+            "Neutral": 2,
+            "Mixed": 0,
+            "Insufficient Evidence": 3
+        },
+        "public_sentiment": {
+            "Positive": 3,
+            "Negative": 0,
+            "Neutral": 1,
+            "Mixed": 0,
+            "Insufficient Evidence": 10
+        },
+        "festival_relevant_articles": 8,
+        "positive_business_articles": [
+            "Sankranti ticket scramble begins early in Hyderabad - The New Indian Express",
+            "BJP MP seeks more MMTS services, special trains for Sabarimala, Sankranti - The Hindu",
+            "SCR announces special trains from Hyderabad for Sankranti - The Hans India",
+            "Sankranti Train Ticket Bookings to Begin on November 14; Railways Advises Early Reservations - Munsif News 24x7",
+            "Kailasagiri to Get a Science Museum and Planetarium in 2027 - Yo Vizag",
+            "Two-months ahead, train tickets to AP sold out for Sankranthi - The Times of India",
+            "Sankranthi 2027: Naga Vamsi bringing MAD Juniors - Telugu360",
+            "Pocket Rockets Release Plans Changed? Sankranthi 2027 Now the Preferred Target - TeluguBulletin.com"
+        ],
+        "negative_business_articles": [
+            "Cyclones Hit Hard on ASR Tourism, Footfall Falls by 60 PC - Deccan Chronicle"
+        ],
+        "article_titles": [
+            "Science museum atop Kailasagiri to open post-Sankranti - The Hindu",
+            "Sankranti ticket scramble begins early in Hyderabad - The New Indian Express",
+            "Cyclones Hit Hard on ASR Tourism, Footfall Falls by 60 PC - Deccan Chronicle",
+            "BJP MP seeks more MMTS services, special trains for Sabarimala, Sankranti - The Hindu",
+            "Sankranti Holidays 2027: How Many Days Will Schools Remain Closed in AP and Telangana? - Asianet Newsable",
+            "SCR announces special trains from Hyderabad for Sankranti - The Hans India",
+            "Vizag-Thailand Buddhist Tourism Ties In Focus - Yo Vizag",
+            "Sankranti Train Ticket Bookings to Begin on November 14; Railways Advises Early Reservations - Munsif News 24x7",
+            "Annamayya’s ‘Brahmam Okkate’ Goes Global, CBN Gives a Shoutout! - Gulte",
+            "Andhra Pradesh Government to Revive Nandi Awards - Yo Vizag",
+            "Kailasagiri to Get a Science Museum and Planetarium in 2027 - Yo Vizag",
+            "Two-months ahead, train tickets to AP sold out for Sankranthi - The Times of India",
+            "Sankranthi 2027: Naga Vamsi bringing MAD Juniors - Telugu360",
+            "Pocket Rockets Release Plans Changed? Sankranthi 2027 Now the Preferred Target - TeluguBulletin.com"
+        ]
+    },
+    "Telangana": {
+        "total_articles": 15,
+        "successful_analyses": 15,
+        "failed_analyses": 0,
+        "festival_relevance": {
+            "High": 4,
+            "Medium": 1,
+            "Low": 1,
+            "Not Relevant": 9,
+            "Insufficient Evidence": 0
+        },
+        "business_sentiment": {
+            "Positive": 1,
+            "Negative": 3,
+            "Neutral": 5,
+            "Mixed": 0,
+            "Insufficient Evidence": 6
+        },
+        "public_sentiment": {
+            "Positive": 0,
+            "Negative": 3,
+            "Neutral": 0,
+            "Mixed": 0,
+            "Insufficient Evidence": 12
+        },
+        "festival_relevant_articles": 5,
+        "positive_business_articles": [
+            "Millet cafés set to debut in Telangana, create livelihood opportunities for SHG women - The Times of India"
+        ],
+        "negative_business_articles": [
+            "Two held for allegedly procuring, selling banned Chinese manja ahead of Sankranti - Telangana Today",
+            "Two held for selling banned Chinese manja ahead of Sankranti - The Hindu",
+            "Hyderabad man held for procuring Chinese manja, 240 bobbins seized - The Siasat Daily"
+        ],
+        "article_titles": [
+            "Sankranti boost? Telangana weighs subsidised grocery basket through ration shops - The Times of India",
+            "Two held for allegedly procuring, selling banned Chinese manja ahead of Sankranti - Telangana Today",
+            "Two held for selling banned Chinese manja ahead of Sankranti - The Hindu",
+            "Climate Conclave will highlight Telangana’s Rs 10,000 crore El Nino plan, says Uttam - The New Indian Express",
+            "Telangana Govt Notifies 2027 General, Optional Holidays - Deccan Chronicle",
+            "Telangana CM Revanth Reddy slams KCR for \"mounting heavy debt\" on state - https://www.indiagazette.com/",
+            "Telangana to launch ₹10,000 Crore El Niño, Drought Mitigation Plan - The Times of India",
+            "Telangana announces Rs 10,000 crore El Nino, drought mitigation programme - Telangana Today",
+            "Sri Sri Ravi Shankar, Revanth call for green growth - The New Indian Express",
+            "Millet cafés set to debut in Telangana, create livelihood opportunities for SHG women - The Times of India",
+            "CM Revanth plans statewide tour after Sankranti, targets BRS, BJP - The Siasat Daily",
+            "Telangana Announces 2027 Holiday List - The Hans India",
+            "Hyderabad man held for procuring Chinese manja, 240 bobbins seized - The Siasat Daily",
+            "Cong govt plans subsidised grocery scheme for PDS from Sankranthi - The Times of India",
+            "Oil, pulses, sugar could soon be sold at Telangana ration shops - The Siasat Daily"
+        ]
+    },
+    "Tamil Nadu": {
+        "total_articles": 14,
+        "successful_analyses": 14,
+        "failed_analyses": 0,
+        "festival_relevance": {
+            "High": 10,
+            "Medium": 0,
+            "Low": 2,
+            "Not Relevant": 2,
+            "Insufficient Evidence": 0
+        },
+        "business_sentiment": {
+            "Positive": 5,
+            "Negative": 1,
+            "Neutral": 4,
+            "Mixed": 1,
+            "Insufficient Evidence": 3
+        },
+        "public_sentiment": {
+            "Positive": 3,
+            "Negative": 0,
+            "Neutral": 0,
+            "Mixed": 0,
+            "Insufficient Evidence": 11
+        },
+        "festival_relevant_articles": 10,
+        "positive_business_articles": [
+            "Salem Anklet manufacturers see a silver lining as metal price dips Rs 2L/ kg in 10 months - The New Indian Express",
+            "Silver price dip revives Salem’s anklet industry - The New Indian Express",
+            "Ajith Kumar's Racing Documentary Gladiators Locks Pongal 2027 for Worldwide Theatrical Release - Sacnilk",
+            "Pongal 2027 Train Tickets: January 12 Bookings for Southern District Trains Sold Out in 15 Minutes - LiveChennai",
+            "Pongal 2027 Train Tickets: January 12 Bookings for Southern District Trains Sold Out in 15 Minutes - LiveChennai"
+        ],
+        "negative_business_articles": [
+            "Tamil Nadu weavers seek more time to complete Pongal dhotis, sarees orders - The Hawk"
+        ],
+        "article_titles": [
+            "Pongal | Harvest Festival, Rituals, Tamil Nadu, India, & Rice - Britannica",
+            "Tamil Nadu CM Vijay launches distribution of cakes, greeting cards and sweet pongal to school students for Children’s Day - The Hindu",
+            "TN weavers seek yarn test reports for Pongal freebies - The New Indian Express",
+            "5 Harvest Festivals Around the World - Britannica",
+            "Salem Anklet manufacturers see a silver lining as metal price dips Rs 2L/ kg in 10 months - The New Indian Express",
+            "Silver price dip revives Salem’s anklet industry - The New Indian Express",
+            "Tamil Nadu 3 Free LPG Cylinder Scheme: Government to Identify Beneficiaries Ahead of Pongal - LiveChennai",
+            "Tamil Nadu appoints senior IAS officers to monitor production of free Pongal gifts - The Hans India",
+            "Tamil Nadu Assigns Senior IAS Officers to Oversee Free Saree and Dhoti Production for Pongal 2027 - Indian Masterminds",
+            "Ajith Kumar's Racing Documentary Gladiators Locks Pongal 2027 for Worldwide Theatrical Release - Sacnilk",
+            "Tamil Nadu weavers seek more time to complete Pongal dhotis, sarees orders - The Hawk",
+            "Pongal Train Ticket Booking 2027: Booking Opens Today for January 13 Travel - LiveChennai",
+            "Pongal 2027 Train Tickets: January 12 Bookings for Southern District Trains Sold Out in 15 Minutes - LiveChennai",
+            "Pongal 2027 Train Tickets: January 12 Bookings for Southern District Trains Sold Out in 15 Minutes - LiveChennai"
+        ]
+    },
+    "Kerala": {
+        "total_articles": 4,
+        "successful_analyses": 4,
+        "failed_analyses": 0,
+        "festival_relevance": {
+            "High": 0,
+            "Medium": 0,
+            "Low": 0,
+            "Not Relevant": 4,
+            "Insufficient Evidence": 0
+        },
+        "business_sentiment": {
+            "Positive": 0,
+            "Negative": 0,
+            "Neutral": 0,
+            "Mixed": 0,
+            "Insufficient Evidence": 4
+        },
+        "public_sentiment": {
+            "Positive": 0,
+            "Negative": 0,
+            "Neutral": 0,
+            "Mixed": 0,
+            "Insufficient Evidence": 4
+        },
+        "festival_relevant_articles": 0,
+        "positive_business_articles": [],
+        "negative_business_articles": [],
+        "article_titles": [
+            "Sabarimala Temple To Open On November 16 For Mandala-Makaravilakku Season; All You Need To Know - Free Press Journal",
+            "Kerala beyond the backwaters: Why you should visit in 2027 - Euronews.com",
+            "Inside Kerala’s District Collector’s Internship Programme - The New Indian Express",
+            "East Singhbhum: Sohrai Festival Preparations - Prokerala"
+        ]
+    },
+    "Karnataka": {
+        "total_articles": 5,
+        "successful_analyses": 5,
+        "failed_analyses": 0,
+        "festival_relevance": {
+            "High": 1,
+            "Medium": 1,
+            "Low": 1,
+            "Not Relevant": 2,
+            "Insufficient Evidence": 0
+        },
+        "business_sentiment": {
+            "Positive": 1,
+            "Negative": 0,
+            "Neutral": 1,
+            "Mixed": 0,
+            "Insufficient Evidence": 3
+        },
+        "public_sentiment": {
+            "Positive": 0,
+            "Negative": 0,
+            "Neutral": 1,
+            "Mixed": 0,
+            "Insufficient Evidence": 4
+        },
+        "festival_relevant_articles": 2,
+        "positive_business_articles": [
+            "Partner locks Sankranti release - The New Indian Express"
+        ],
+        "negative_business_articles": [],
+        "article_titles": [
+            "Partner locks Sankranti release - The New Indian Express",
+            "Karunadotsava: This Bengaluru temple tracks both solstices, not just Makara Sankranti - Deccan Herald",
+            "Kumaraswamy Sets Sankranti Deadline To Address KIOCL Issues - Deccan Chronicle",
+            "Karnataka Holiday Calendar 2027: Government Releases Full List Of Public Holidays - NDTV Profit",
+            "Smart leave planning can unlock longer breaks in 2027 - Bangalore Mirror"
+        ]
+    }
+}
