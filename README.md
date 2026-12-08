@@ -1,9 +1,9 @@
 # Sankranthi & Pongal Sentiment Analysis
 
 ## Project Overview
-This project analyzes festival-related cultural, business, and agricultural trends during the Sankranthi and Pongal season across five South Indian states.
+This project performs AI-based sentiment analysis of Sankranthi and Pongal-related news across five South Indian states. It uses Google Gemini AI with LangChain to analyze cultural, business, agricultural, and festival-related information.
 
-It collects news articles and agricultural market arrival data, applies AI-based sentiment analysis using Google Gemini, and presents the results through an interactive Streamlit dashboard.
+The project processes collected news articles and generates structured JSON and CSV reports.
 
 ## States Covered
 - Andhra Pradesh
@@ -13,45 +13,45 @@ It collects news articles and agricultural market arrival data, applies AI-based
 - Karnataka
 
 ## Project Objectives
-- Collect Sankranthi and Pongal-related news.
-- Analyze business and public sentiment.
-- Collect agricultural market arrival data.
-- Perform state-wise sentiment analysis.
-- Visualize insights through an interactive dashboard.
+- Collect regional Sankranthi and Pongal-related news.
+- Identify festival-related business trends.
+- Analyze business sentiment and public sentiment where evidence is available.
+- Classify festival relevance.
+- Generate structured state-wise analysis data.
 
 ## Technologies Used
 - Python
 - Google Gemini AI
 - LangChain
-- Streamlit
-- Plotly
-- SQLite / JSON / CSV
-- RSS Feeds
-- AGMARKNET API
+- Python-dotenv
+- JSON
+- CSV
+- RSS News Feeds
 
 ## Project Workflow
 1. Collect festival-related and regional business news.
-2. Collect agricultural market arrival data.
-3. Clean and validate collected information.
-4. Use Gemini AI for sentiment analysis.
-5. Generate state-wise reports.
-6. Display insights using a Streamlit dashboard.
+2. Store the collected articles in JSON and CSV formats.
+3. Validate the collected news data.
+4. Send article titles and available descriptions to Google Gemini using LangChain.
+5. Classify business sentiment, public sentiment, and festival relevance.
+6. Save the analysis results in JSON and CSV formats.
 
 ## Key Features
-- Automated news collection.
-- AI-powered sentiment classification.
-- State-wise analysis across five South Indian states.
-- Agricultural market data collection.
-- Business and public sentiment analysis.
-- Interactive dashboard and reports.
+- Automated AI-based news sentiment analysis.
+- Analysis across five South Indian states.
+- Business sentiment classification.
+- Evidence-based public sentiment classification.
+- Festival relevance identification.
+- Error handling and retry mechanism.
+- JSON and CSV output generation.
 
-## Project Outputs
-The project generates:
-- JSON and CSV datasets.
-- Festival sentiment analysis results.
-- Regional business news reports.
-- State-wise sentiment reports.
-- Interactive Streamlit dashboard.
+## Project Files
+- `analyze_festival_sentiment.py` – Main sentiment analysis program.
+- `festival_business_news.json` – Collected news article dataset.
+- `festival_business_news.csv` – News dataset in CSV format.
+- `festival_sentiment_results.json` – Final sentiment analysis results.
+- `festival_sentiment_results.csv` – Sentiment results in CSV format.
+- `requirements.txt` – Required Python packages.
 
 ## How to Run the Project
 
@@ -65,31 +65,47 @@ git clone https://github.com/mattelashivathmika/Sankranthi-Pongal-Sentiment-Anal
 cd Sankranthi-Pongal-Sentiment-Analysis
 ```
 
-### 3. Install dependencies
+### 3. Create and activate a virtual environment
+```bash
+python -m venv venv
+```
+
+Windows PowerShell:
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 4. Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configure your API key
-Create a `.env` file in the project folder and add your Gemini API key using the environment variable name expected by the project.
-
-Do not upload your `.env` file or API key to GitHub.
-
-### 5. Run the dashboard
-```bash
-streamlit run dashboard.py
+### 5. Configure the Gemini API key
+Create a `.env` file in the project folder and add:
+```env
+GOOGLE_API_KEY=your_api_key_here
 ```
 
+Never upload your `.env` file or API key to GitHub.
+
+### 6. Run the analysis
+```bash
+python analyze_festival_sentiment.py
+```
+
+## Project Outputs
+The program generates:
+- `festival_sentiment_results.json`
+- `festival_sentiment_results.csv`
+
 ## Important Note
-The collected data represents the pre-festival analysis and available information at the time of collection. It should not be interpreted as actual post-festival outcomes or as a representative survey of public opinion.
+The analysis is based on collected news article titles and available descriptions. Public sentiment is classified as insufficient evidence when the available news content does not support a reliable conclusion. The results represent collected news evidence and should not be treated as a representative public opinion survey or actual post-festival outcomes.
 
 ## Future Enhancements
-- Expand news source coverage.
-- Improve regional language sentiment analysis.
-- Add more agricultural and market indicators.
-- Improve dashboard visualizations.
-- Include post-festival trend comparisons.
+- Expand regional news source coverage.
+- Improve regional language analysis.
+- Add more reliable state-level source verification.
+- Improve sentiment analysis accuracy.
 
 ## Author
 **Shivathmika Matla**
-
