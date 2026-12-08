@@ -4,63 +4,132 @@
     "regions": [
         {
             "state": "Andhra Pradesh",
-            "business_regions": [
+            "cities": [
                 "Vijayawada",
                 "Visakhapatnam",
-                "Tirupati",
-                "Guntur",
                 "Rajahmundry",
-                "Eluru",
-                "Kakinada",
-                "Bhimavaram"
+                "Tirupati"
+            ],
+            "retail_markets": [
+                "Governorpet",
+                "Dwarakanagar"
+            ],
+            "wholesale_markets": [
+                "Rythu Bazaars",
+                "Gudavalli Agricultural Markets"
+            ],
+            "agricultural_markets": [
+                "Guntur Mirchi Yard",
+                "Kurnool Agricultural Market"
+            ],
+            "tourism_regions": [
+                "Konaseema",
+                "Araku Valley",
+                "Tirumala"
             ]
         },
         {
             "state": "Telangana",
-            "business_regions": [
+            "cities": [
                 "Hyderabad",
                 "Warangal",
                 "Karimnagar",
-                "Nizamabad",
-                "Khammam",
-                "Mahabubnagar",
-                "Nalgonda"
+                "Nizamabad"
+            ],
+            "retail_markets": [
+                "Abids",
+                "Banjara Hills",
+                "Koti"
+            ],
+            "wholesale_markets": [
+                "Begum Bazaar",
+                "Gudimalkapur Market"
+            ],
+            "agricultural_markets": [
+                "Bowenpally Agricultural Market",
+                "Warangal e-NAM Market"
+            ],
+            "tourism_regions": [
+                "Hyderabad Heritage Sites",
+                "Bhadradri Kothagudem",
+                "Telangana Rural Circuits"
             ]
         },
         {
             "state": "Tamil Nadu",
-            "business_regions": [
+            "cities": [
                 "Chennai",
-                "Coimbatore",
                 "Madurai",
-                "Salem",
-                "Tiruchirappalli",
-                "Tirunelveli",
-                "Erode",
+                "Coimbatore",
                 "Thanjavur"
+            ],
+            "retail_markets": [
+                "T. Nagar",
+                "Pondy Bazaar",
+                "Anna Salai"
+            ],
+            "wholesale_markets": [
+                "Koyambedu Wholesale Market Complex"
+            ],
+            "agricultural_markets": [
+                "Uzhavar Sandhais (Farmers Markets)",
+                "Erode Turmeric Markets"
+            ],
+            "tourism_regions": [
+                "Madurai Meenakshi Temple",
+                "Thanjavur Delta Region",
+                "Ooty"
             ]
         },
         {
             "state": "Kerala",
-            "business_regions": [
+            "cities": [
                 "Thiruvananthapuram",
                 "Kochi",
                 "Kozhikode",
-                "Thrissur",
-                "Palakkad",
-                "Wayanad"
+                "Palakkad"
+            ],
+            "retail_markets": [
+                "M.G. Road Kochi",
+                "Connemara Market Trivandrum"
+            ],
+            "wholesale_markets": [
+                "Chalai Market",
+                "Broadway Kochi"
+            ],
+            "agricultural_markets": [
+                "Palakkad Agricultural Wholesale Markets"
+            ],
+            "tourism_regions": [
+                "Palakkad Gap",
+                "Wayanad",
+                "Backwaters"
             ]
         },
         {
             "state": "Karnataka",
-            "business_regions": [
+            "cities": [
                 "Bengaluru",
                 "Mysuru",
-                "Mangaluru",
-                "Hubballi-Dharwad",
-                "Belagavi",
-                "Davangere",
-                "Kalaburagi"
+                "Hubballi",
+                "Mangaluru"
+            ],
+            "retail_markets": [
+                "Commercial Street",
+                "Chickpet"
+            ],
+            "wholesale_markets": [
+                "KR Market",
+                "Yeshwantpur APMC Market"
+            ],
+            "agricultural_markets": [
+                "APMC Yard Davanagere",
+                "APMC Yard Hubballi"
+            ],
+            "tourism_regions": [
+                "Mysuru Palace",
+                "Coorg",
+                "Hampi"
             ]
         }
     ],
@@ -70,69 +139,56 @@
             "cultural_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "High-volume family reunions centered around ancestral villages in coastal districts (Godavari, Krishna, Guntur).",
-                    "Extensive traditional festivities including Haridasu recitals, Bhogi bonfires, kite flying competitions, and rural cockfights.",
-                    "Peak seasonal travel back to home towns leading to fully booked trains, buses, and private vehicles."
+                    "Large-scale return migration from urban centers to native villages for Bhogi and Sankranthi.",
+                    "High engagement in traditional kite flying, cockfights in coastal districts, and Haridasu processions.",
+                    "Extensive family gatherings and preparation of traditional sweets like Ariselu and Pesarattu."
                 ],
                 "evidence": [
-                    "Historical patterns of mass urban-to-rural migration during Sankranthi week resulting in special RTC bus and train operations.",
-                    "High cultural significance of Pedda Panduga (the main Sankranthi day) driving community participation across rural and semi-urban clusters."
+                    "Historically, Sankranthi remains the state's largest cultural migration and family reunion event."
                 ],
                 "sources": [
-                    "https://www.ap.gov.in",
-                    "https://www.apsrtc.ap.gov.in"
+                    "https://www.ap.gov.in"
                 ]
             },
             "business_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Robust retail spending on ethnic wear, gold and silver jewellery, consumer electronics, and festive FMCG goods.",
-                    "Surge in hospitality, resort, and homestay bookings in rural tourism circuits and tier-2/tier-3 cities.",
-                    "Intense commercial activity in wholesale cloth markets (such as Mangalagiri and Dharmavaram textiles) and agricultural input retail."
+                    "Strong surge in retail apparel, gold jewellery purchases, and home electronics.",
+                    "High demand for private transport (buses, trains, cabs) due to massive holiday travel.",
+                    "Robust hospitality bookings in coastal tourism pockets like Konaseema."
                 ],
                 "evidence": [
-                    "Consistent multi-year trends of heightened merchant sales and discount campaigns launched by major retail chains ahead of Bhogi.",
-                    "Significant influx of remittances and spending power brought by rural households participating in the Kharif harvest cash cycle."
+                    "Annual festive retail sales historically record double-digit growth during the Sankranthi week."
                 ],
                 "sources": [
-                    "https://www.apindustries.gov.in",
-                    "https://www.ibef.org"
+                    "https://www.ap.gov.in"
                 ]
             },
             "harvesting_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Successful completion and market arrival of the Kharif paddy (Samba/Paddy-II) harvest across the Godavari and Krishna delta regions.",
-                    "Steady market arrivals and favorable pricing expectations for commercial crops such as cotton, chilli, and turmeric.",
-                    "Healthy liquidity among agrarian communities leading to direct re-investment in agricultural machinery, vehicles, and household assets."
+                    "Paddy and sugarcane harvesting peaks during the festival, symbolizing the 'Pedda Panduga' (Big Festival).",
+                    "Farmer liquidity expected to improve following Kharif crop market arrivals."
                 ],
                 "evidence": [
-                    "Department of Agriculture, Cooperation & Farmers Welfare seasonal crop monitoring reports indicating stable yield estimates in major canal-irrigated zones.",
-                    "Active procurement operations managed through Rythu Bharosa Kendras (RBKs) providing reliable market support."
+                    "Coastal Andhra districts serve as major paddy granaries where harvest coincides precisely with January."
                 ],
                 "sources": [
-                    "https://agricoop.nic.in",
-                    "https://www.enam.gov.in"
+                    "https://apagri.ap.gov.in"
                 ]
             },
             "websites": [
                 {
                     "website_name": "Government of Andhra Pradesh Portal",
                     "url": "https://www.ap.gov.in",
-                    "information_type": "Official announcements, cultural events, and state administrative circulars.",
-                    "relevance": "Provides baseline official data on festival safety, transport arrangements, and public celebrations."
+                    "information_type": "Government and tourism updates",
+                    "relevance": "Official state portal providing administrative and cultural announcements."
                 },
                 {
-                    "website_name": "AP State Road Transport Corporation",
-                    "url": "https://www.apsrtc.ap.gov.in",
-                    "information_type": "Special transport schedules, passenger traffic trends, and ticketing analytics.",
-                    "relevance": "Key indicator of mass travel sentiment and urban-to-rural mobility."
-                },
-                {
-                    "website_name": "e-NAM National Agriculture Market",
-                    "url": "https://www.enam.gov.in",
-                    "information_type": "Manddi arrivals, daily commodity prices, and agricultural trade volume statistics.",
-                    "relevance": "Direct measure of post-harvest crop liquidity and market sentiment."
+                    "website_name": "Andhra Pradesh Agriculture Department",
+                    "url": "https://apagri.ap.gov.in",
+                    "information_type": "Agricultural statistics and crop reports",
+                    "relevance": "Tracks paddy and harvest season metrics."
                 }
             ],
             "overall_state_sentiment": "Positive"
@@ -142,69 +198,56 @@
             "cultural_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Vibrant celebration of 'Pedda Panduga' and 'Bhogi' across urban apartments in Hyderabad and traditional rural districts.",
-                    "Widespread kite flying festivals (particularly the International Kite Festival in Hyderabad),rangoli competitions, and traditional culinary preparations.",
-                    "Significant intra-state travel from Hyderabad to northern and southern rural Telangana districts."
+                    "Celebration of 'Bhogi' and 'Sankranthi' with traditional bonfires, rangolis, and Haritha Haram/kite festivals.",
+                    "Urban populations travelling to native districts in rural Telangana.",
+                    "Widespread community kite flying events in Hyderabad and district headquarters."
                 ],
                 "evidence": [
-                    "Established cultural calendar events supported by state tourism bodies promoting local arts, Haridasu traditions, and Sankranthi Sambaraalu.",
-                    "High participation rates in urban housing societies and cultural associations."
+                    "Urban-to-rural migration trends follow annual patterns during Sankranthi holidays."
                 ],
                 "sources": [
-                    "https://www.telangana.gov.in",
-                    "https://tourism.telangana.gov.in"
+                    "https://www.telangana.gov.in"
                 ]
             },
             "business_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Surge in consumer electronics, apparel, and automobile purchases in Hyderabad and tier-2 urban centers like Warangal and Karimnagar.",
-                    "Increased activity in gold retail outlets and shopping malls offering special Sankranthi promotional discounts.",
-                    "High demand for outstation travel services, cab aggregators, and hospitality bookings."
+                    "Moderate to high consumer spending in Hyderabad retail hubs and tier-2 cities like Warangal.",
+                    "Increased demand for consumer durables, groceries, and festive apparel.",
+                    "Surge in inter-city transport bookings."
                 ],
                 "evidence": [
-                    "Historical retail sales spikes recorded during January across Telangana commercial districts.",
-                    "Robust consumer confidence indices supported by urban employment and rural agricultural liquidity."
+                    "Retail associations report peak festival sales during January."
                 ],
                 "sources": [
-                    "https://industries.telangana.gov.in",
-                    "https://www.ibef.org"
+                    "https://www.telangana.gov.in"
                 ]
             },
             "harvesting_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Successful harvest of Vanakalam (Kharif) paddy, cotton, and maize crops across major irrigation command areas (Kaleshwaram project zones).",
-                    "Strong arrivals at Agricultural Market Committees (AMCs) for cotton and paddy, leading to positive farmer cash flow.",
-                    "Favorable soil moisture conditions and timely canal water availability sustaining overall agrarian optimism."
+                    "Active harvesting of paddy and cotton crops across northern and central districts.",
+                    "Steady market arrivals at e-NAM agricultural markets."
                 ],
                 "evidence": [
-                    "Telangana State Directorate of Agriculture seasonal crop reports highlighting favorable yield projections across districts like Nizamabad, Khammam, and Nalgonda.",
-                    "Active procurement center operations across rural mandals."
+                    "Kharif paddy and cotton harvest cycles align with the early winter season."
                 ],
                 "sources": [
-                    "https://agriculture.telangana.gov.in",
                     "https://agricoop.nic.in"
                 ]
             },
             "websites": [
                 {
-                    "website_name": "Official Portal of Government of Telangana",
+                    "website_name": "Government of Telangana Official Portal",
                     "url": "https://www.telangana.gov.in",
-                    "information_type": "State news, public holiday announcements, and administrative updates.",
-                    "relevance": "Validates official event scheduling and state-level festival planning."
+                    "information_type": "Government announcements and tourism",
+                    "relevance": "Official gateway for state-level festival arrangements."
                 },
                 {
-                    "website_name": "Telangana State Tourism Development Corporation",
-                    "url": "https://tourism.telangana.gov.in",
-                    "information_type": "Tourism packages, cultural events, and festival tourism promotions.",
-                    "relevance": "Reflects cultural engagement and domestic tourism sentiment."
-                },
-                {
-                    "website_name": "Telangana Agriculture Department",
-                    "url": "https://agriculture.telangana.gov.in",
-                    "information_type": "Crop yield statistics, irrigation status, and farmer welfare schemes.",
-                    "relevance": "Essential source for evaluating harvesting conditions and rural economic sentiment."
+                    "website_name": "Ministry of Agriculture and Farmers Welfare",
+                    "url": "https://agricoop.nic.in",
+                    "information_type": "National agricultural market data",
+                    "relevance": "Provides broader market arrival statistics for Telangana."
                 }
             ],
             "overall_state_sentiment": "Positive"
@@ -214,69 +257,56 @@
             "cultural_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Deeply traditional and multi-day observance of Tamil Nadu's state festival, Pongal (Bhogi Pongal, Surya Pongal, Maattu Pongal, and Kaanum Pongal).",
-                    "Extensive preparation of Chakkarai Pongal in earthen pots, decorative kolams, cattle worship, and family outings to tourist spots on Kaanum Pongal.",
-                    "Traditional sports events, notably Jallikattu in southern districts (Madurai, Alanganallur, Palamedu), drawing massive spectator crowds and media attention."
+                    "Four-day celebration covering Bhogi, Surya Pongal, Maattu Pongal, and Kaanum Pongal.",
+                    "Preparation of sweet Pongal in earthen pots outdoors, thanking nature and livestock.",
+                    "Traditional Jallikattu events in southern districts like Madurai, Alanganallur, and Pudukottai."
                 ],
                 "evidence": [
-                    "Unprecedented cultural engagement rooted in Tamil identity, with state-sponsored village tourism and Pongal celebrations.",
-                    "Annual mass exodus from Chennai to native districts via Southern Railway and state transport services."
+                    "Pongal is Tamil Nadu's paramount cultural harvest festival with deep-rooted state backing for traditional sports."
                 ],
                 "sources": [
-                    "https://www.tn.gov.in",
-                    "https://www.tamiltourism.tn.gov.in"
+                    "https://www.tn.gov.in"
                 ]
             },
             "business_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Massive retail turnover driven by the distribution of government Pongal gift hampers (containing raw rice, sugar, sugarcane, and cash tokens) alongside private retail sales.",
-                    "Peak sales season for Kancheepuram and Arani silk sarees, gold jewellery, home appliances, and traditional brass cookware.",
-                    "High occupancy rates in hotels, homestays, and transport services across heritage and tourism hubs."
+                    "Massive retail rush in Chennai (T. Nagar) and regional textile hubs like Erode and Tiruppur.",
+                    "Government Pongal gift hamper distributions boosting local procurement and retail sentiment.",
+                    "High hotel occupancy and tourism activity in temple towns and hill stations."
                 ],
                 "evidence": [
-                    "Government welfare distributions combined with private corporate bonuses boosting consumer spending power.",
-                    "Consistently high footfall in prominent retail districts such as T. Nagar in Chennai and wholesale markets in Coimbatore and Madurai."
+                    "Historical retail data indicates peak consumer spending on garments and gold during Pongal."
                 ],
                 "sources": [
-                    "https://www.tidco.com",
-                    "https://www.ibef.org"
+                    "https://www.tn.gov.in"
                 ]
             },
             "harvesting_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Peak harvesting period for the Samba and Thaladi paddy crops across the Cauvery delta districts (Thanjavur, Tiruvarur, Nagapattinam).",
-                    "Abundant market arrivals of fresh paddy, jaggery, turmeric, and ceremonial sugarcane used directly in Pongal rituals.",
-                    "Strong agrarian liquidity and farmer optimism following successful reservoir storage levels and irrigation management in the Cauvery basin."
+                    "Completion of the Samba paddy harvest in the Cauvery delta districts.",
+                    "Strong market arrivals for turmeric, sugarcane, and paddy, feeding into Pongal rituals."
                 ],
                 "evidence": [
-                    "Tamil Nadu Agricultural Department crop condition reports confirming favorable Samba paddy maturation.",
-                    "High demand and premium pricing for locally grown special Pongal sugarcane and turmeric varieties in Uzhavar Sandhais (farmers' markets)."
+                    "Pongal literally celebrates the gathering of the harvest, directly linking agricultural output to festival sentiment."
                 ],
                 "sources": [
-                    "https://www.tn.gov.in/agri",
-                    "https://agricoop.nic.in"
+                    "https://www.tn.gov.in"
                 ]
             },
             "websites": [
                 {
-                    "website_name": "Government of Tamil Nadu Official Portal",
+                    "website_name": "Government of Tamil Nadu Portal",
                     "url": "https://www.tn.gov.in",
-                    "information_type": "State announcements, welfare scheme details (Pongal gift hampers), and public notices.",
-                    "relevance": "Direct source for government intervention measures and administrative festival support."
+                    "information_type": "State governance and public welfare schemes",
+                    "relevance": "Publishes official Pongal festival guidelines and welfare hamper details."
                 },
                 {
                     "website_name": "Tamil Nadu Tourism Development Corporation",
-                    "url": "https://www.tamiltourism.tn.gov.in",
-                    "information_type": "Festival tourism itineraries, Jallikattu schedules, and cultural event guides.",
-                    "relevance": "Provides insight into tourism activity and regional cultural celebrations."
-                },
-                {
-                    "website_name": "Tamil Nadu Agricultural Department",
-                    "url": "https://www.tn.gov.in/agri",
-                    "information_type": "Crop reports, Samba paddy harvesting status, and agricultural market updates.",
-                    "relevance": "Critical for assessing agricultural output and rural purchasing power."
+                    "url": "https://www.ttdconline.com",
+                    "information_type": "Tourism events and Jallikattu schedules",
+                    "relevance": "Provides official cultural tourism schedules for Pongal."
                 }
             ],
             "overall_state_sentiment": "Positive"
@@ -286,69 +316,55 @@
             "cultural_sentiment": {
                 "sentiment": "Neutral",
                 "expectations": [
-                    "Sankranthi/Pongal is not a primary traditional festival native to Kerala; celebrations are largely confined to Tamil diaspora communities, border regions (such as Palakkad, Idukki, and parts of Thiruvananthapuram), and specific temples.",
-                    "Cultural focus remains on local temple festivals (Utsavams) and the impending regional harvest festival of Vishu (in April), rather than Sankranthi.",
-                    "Minimal disruption to standard daily life and regular cultural routines across the majority of the state."
+                    "Celebrated primarily as Makara Sankranti in northern border regions (Kasargod/Palakkad) and at Sabarimala.",
+                    "Observance of Makara Jyothi at Sabarimala temple, drawing millions of pilgrims.",
+                    "Muted general public celebrations compared to Onam or Vishu, as Pongal is regional to Tamil diaspora and border communities."
                 ],
                 "evidence": [
-                    "Cultural calendars show minimal state-wide public participation in Sankranthi-specific rituals outside of Tamil migrant pockets and select Bhagavathy temples.",
-                    "Lack of statutory holiday status for Makar Sankranthi in Kerala's official holiday list."
+                    "Cultural footprint of Sankranthi in Kerala is largely localized to Tamil migrant communities and temple pilgrimage circuits."
                 ],
                 "sources": [
-                    "https://kerala.gov.in",
-                    "https://www.keralatourism.org"
+                    "https://kerala.gov.in"
                 ]
             },
             "business_sentiment": {
                 "sentiment": "Neutral",
                 "expectations": [
-                    "Business and retail activity operates at standard seasonal levels without any notable Sankranthi-driven surge.",
-                    "Niche retail demand for specific festival ingredients (jaggery, rice, sugarcane) restricted to localized diaspora markets.",
-                    "Tourism sector driven by general winter vacation and Sabarimala pilgrimage season rather than Pongal/Sankranthi tourism."
+                    "Retail business remains stable without major festival-driven spikes, except for pilgrim-centric commerce around Sabarimala.",
+                    "Transport sectors experience heavy traffic due to Sabarimala return pilgrims rather than local festival travel."
                 ],
                 "evidence": [
-                    "Absence of festival-specific promotional retail campaigns by major Kerala merchant associations for Makar Sankranthi.",
-                    "Retail markets focus instead on post-Christmas clearances and general winter tourism."
+                    "Economic indicators show standard retail patterns during mid-January outside of pilgrim hubs."
                 ],
                 "sources": [
-                    "https://kerala.gov.in/industries",
-                    "https://www.ibef.org"
+                    "https://kerala.gov.in"
                 ]
             },
             "harvesting_sentiment": {
                 "sentiment": "Neutral",
                 "expectations": [
-                    "Agricultural cycles in Kerala (such as the Puncha or Kole land paddy harvests) do not align uniformly with the January Sankranthi window.",
-                    "Steady baseline agricultural activity in plantation crops (rubber, tea, coffee, spices) with independent price trends unlinked to Sankranthi.",
-                    "Normal functioning of local agricultural markets without major festival-induced supply or demand spikes."
+                    "Virippu/Puncha paddy harvesting underway in select regions like Palakkad, but not tied universally to Makara Sankranti celebrations.",
+                    "Steady agricultural operations without major market disruption."
                 ],
                 "evidence": [
-                    "Kerala State Department of Agriculture crop calendars indicating staggered harvesting schedules across different agro-climatic zones.",
-                    "Absence of major festival crop marketing peaks for Makar Sankranthi in the state."
+                    "Kerala's primary agricultural harvest festivals are distinct from Makara Sankranti."
                 ],
                 "sources": [
-                    "https://www.kerala.gov.in/agriculture",
-                    "https://agricoop.nic.in"
+                    "https://www.kerala.gov.in"
                 ]
             },
             "websites": [
                 {
                     "website_name": "Government of Kerala Portal",
                     "url": "https://kerala.gov.in",
-                    "information_type": "Official state gazette, holiday lists, and administrative portals.",
-                    "relevance": "Confirms the official administrative status and holiday observance of festivals in the state."
+                    "information_type": "Official state updates and announcements",
+                    "relevance": "Provides administrative information and pilgrim management notices."
                 },
                 {
                     "website_name": "Kerala Tourism",
                     "url": "https://www.keralatourism.org",
-                    "information_type": "Tourism calendars, seasonal travel trends, and cultural event listings.",
-                    "relevance": "Demonstrates the focus on winter tourism and Sabarimala rather than Sankranthi."
-                },
-                {
-                    "website_name": "Department of Agriculture Development & Farmers' Welfare, Kerala",
-                    "url": "https://www.kerala.gov.in/agriculture",
-                    "information_type": "Crop production data, seasonal calendars, and agricultural updates.",
-                    "relevance": "Provides accurate baseline data showing non-alignment of major harvests with Sankranthi."
+                    "information_type": "Tourism and festival information",
+                    "relevance": "Covers Sabarimala and seasonal tourism trends in January."
                 }
             ],
             "overall_state_sentiment": "Neutral"
@@ -358,97 +374,81 @@
             "cultural_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Widespread celebration of Makara Sankramana across Karnataka, highlighted by the traditional exchange of 'Ellu Bella' (sesame, jaggery, fried groundnuts, and copra) with the customary greeting 'Ellu bella thindu mellana maathadu'.",
-                    "Special rituals including cattle decoration and procession ('Kichchu Haisuvudu' or jumping over fire) in rural areas of North and South Karnataka.",
-                    "Significant pilgrimage and visitor influx to sacred river banks (Cauvery in Talakadu, Krishna river basin) and major temples."
+                    "Celebrated as Makara Sankramana, featuring 'Ellu Birodhu' (exchanging sesame and jaggery) and 'Kichchu Haayisuvodu' (walking cattle through fire).",
+                    "Traditional devotion at temples across Mysuru, Bengaluru, and coastal districts.",
+                    "Family get-togethers and rural visits."
                 ],
                 "evidence": [
-                    "Deeply entrenched folk traditions across Mysore, Mandya, Tumakuru, and North Karnataka districts.",
-                    "High participation in community gatherings and traditional feasts."
+                    "Sankramana is a widely observed traditional festival across rural and urban Karnataka."
                 ],
                 "sources": [
-                    "https://karnataka.gov.in",
-                    "https://www.karnatakatourism.org"
+                    "https://karnataka.gov.in"
                 ]
             },
             "business_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Healthy retail demand for festive grocery items (sesame, jaggery, dry fruits), traditional garments, and gold jewellery.",
-                    "Active commercial trade in agricultural mandis across Hubballi, Davangere, and Bengaluru.",
-                    "Strong travel demand as urban professionals from Bengaluru travel back to native hometowns across the state."
+                    "Healthy retail demand for jaggery, sesame, sugarcane, and festive grocery items in markets like KR Market.",
+                    "Steady garment and gold retail activity in Bengaluru and Mysuru.",
+                    "Domestic tourism boost in heritage and hill regions."
                 ],
                 "evidence": [
-                    "Consistent retail market trends showing high turnover in traditional sweet ingredients and gift items during Sankramana week.",
-                    "Special KSRTC bus operations catering to high outbound passenger traffic from Bengaluru."
+                    "APMC and retail market data reflect seasonal spikes in commodity trade for Sankranthi."
                 ],
                 "sources": [
-                    "https://karnatakatourism.org",
-                    "https://www.ibef.org"
+                    "https://karnataka.gov.in"
                 ]
             },
             "harvesting_sentiment": {
                 "sentiment": "Positive",
                 "expectations": [
-                    "Successful harvesting of Kharif paddy, maize, ragi, and commercial crops such as sugarcane and cotton in major agricultural belts.",
-                    "Steady arrivals at APMC yards across Haveri, Dharwad, and Belagavi, supporting strong farmer liquidity.",
-                    "Favorable reservoir storage levels in Krishnarajasagara (KRS) and Tungabhadra supporting agricultural stability."
+                    "Harvesting of paddy, sugarcane, and ragi reaching completion in southern and coastal districts.",
+                    "Favorable market arrivals at APMC yards across the state."
                 ],
                 "evidence": [
-                    "Karnataka State Department of Agriculture seasonal reports noting satisfactory crop yields across major districts.",
-                    "Active procurement and trading activity in APMC markets ahead of the festival."
+                    "Sankramana marks the conclusion of the principal harvest season in Karnataka's agrarian belt."
                 ],
                 "sources": [
-                    "https://raitamitra.karnataka.gov.in",
-                    "https://agricoop.nic.in"
+                    "https://raitamitra.karnataka.gov.in"
                 ]
             },
             "websites": [
                 {
-                    "website_name": "Government of Karnataka Official Portal",
+                    "website_name": "Government of Karnataka Portal",
                     "url": "https://karnataka.gov.in",
-                    "information_type": "State announcements, festival notifications, and governance updates.",
-                    "relevance": "Provides official context for state-level festival observances and public holidays."
+                    "information_type": "State government announcements",
+                    "relevance": "Official repository for regional festival declarations and updates."
                 },
                 {
-                    "website_name": "Karnataka Tourism",
-                    "url": "https://www.karnatakatourism.org",
-                    "information_type": "Cultural festival listings, heritage tourism guides, and travel advisories.",
-                    "relevance": "Reflects cultural heritage events and domestic tourism trends during Sankramana."
-                },
-                {
-                    "website_name": "Raita Mitra - Department of Agriculture, Karnataka",
+                    "website_name": "Karnataka Agriculture Department (Raitha Mitra)",
                     "url": "https://raitamitra.karnataka.gov.in",
-                    "information_type": "Market prices, crop advisories, and agricultural statistics.",
-                    "relevance": "Crucial for evaluating crop harvest status and farmer economic sentiment."
+                    "information_type": "Crop statistics and APMC market updates",
+                    "relevance": "Provides data on harvest yields and market arrivals."
                 }
             ],
             "overall_state_sentiment": "Positive"
         }
     ],
     "south_india_consolidation": {
-        "cultural_sentiment": "The cultural sentiment across South India for Sankranthi/Pongal 2027 is overwhelmingly positive in Andhra Pradesh, Telangana, Tamil Nadu, and Karnataka, driven by deep-rooted agrarian traditions, family reunions, traditional food preparations, and high-profile regional festivals such as Jallikattu and kite festivals. Kerala maintains a neutral cultural sentiment, as Makar Sankranthi is not a major traditional festival in the state, with attention instead directed toward local temple festivals and Vishu.",
-        "business_sentiment": "Business sentiment is strong and positive across Andhra Pradesh, Telangana, Tamil Nadu, and Karnataka, fueled by heightened retail sales in apparel, gold, consumer electronics, and festive FMCG goods, alongside massive urban-to-rural transportation demand. Kerala exhibits neutral business sentiment with standard retail activity uninfluenced by festival spikes.",
-        "harvesting_sentiment": "Harvesting sentiment is positive in the agricultural powerhouses of Andhra Pradesh, Telangana, Tamil Nadu, and Karnataka, supported by successful Kharif and Samba paddy harvests, favorable sugarcane and cotton yields, and healthy market arrivals that bolster rural cash liquidity. Kerala shows neutral harvesting sentiment due to staggered crop cycles that do not peak during the January festival window.",
+        "cultural_sentiment": "Strongly positive across Tamil Nadu, Andhra Pradesh, Telangana, and Karnataka, driven by traditional harvest rituals, family reunions, and regional sports like Jallikattu. Kerala remains neutral with celebrations restricted to border regions and pilgrim traffic.",
+        "business_sentiment": "Positive retail, textile, and gold market sentiment fueled by festive shopping, government welfare distributions in Tamil Nadu, and massive inter-state/intra-state travel demand.",
+        "harvesting_sentiment": "Positive agrarian outlook overall, with paddy, sugarcane, and turmeric harvests peaking across major river basins and agricultural zones, supporting rural liquidity.",
         "overall_sentiment": "Positive",
         "common_business_trends": [
-            "Massive urban-to-rural migration creating peak demand for public and private transport services.",
-            "Surge in retail consumption across textiles, gold jewellery, consumer electronics, and grocery staples.",
-            "High liquidity among agrarian communities driven by successful Kharif and Samba paddy harvests.",
-            "Active government involvement through welfare hamper distributions, special transport arrangements, and agricultural market support."
+            "Surge in retail apparel and gold jewellery sales during the festival week.",
+            "High demand for public and private transportation due to mass return migration from urban hubs to rural hometowns.",
+            "Increased demand for traditional grocery staples (jaggery, sesame, rice, sugarcane)."
         ],
         "state_specific_opportunities": [
-            "Andhra Pradesh: High-value rural retail spending and hospitality expansion in coastal districts.",
-            "Telangana: Urban retail and e-commerce booms centered around Hyderabad, alongside robust agricultural input demand in irrigation command zones.",
-            "Tamil Nadu: Massive state-wide retail turnover driven by government welfare schemes and traditional silk/gold shopping, coupled with heritage tourism around Jallikattu.",
-            "Karnataka: High demand for traditional festival confectionary ingredients (sesame, jaggery) and rural agro-commercial trade in North Karnataka.",
-            "Kerala: Niche market opportunities for diaspora-specific food products in border districts."
+            "Tamil Nadu: High-volume procurement for government Pongal gift hampers and tourism boost via Jallikattu events.",
+            "Andhra Pradesh & Telangana: High urban-to-rural travel demand and strong consumer durables retail.",
+            "Karnataka: Specialized agri-commodity trade in jaggery and sesame across APMC markets."
         ],
         "potential_risks": [
-            "Unseasonal rainfall or unpredicted weather fluctuations impacting late-stage harvesting or crop quality.",
-            "Supply chain bottlenecks and surging dynamic pricing in transportation during peak travel windows.",
-            "Inflationary pressures affecting retail profit margins and discretionary spending on non-essential consumer goods."
+            "Logistical congestion and surge pricing in public and private transport systems.",
+            "Unseasonal weather or unharvested crop damage risks in specific low-lying delta tracts.",
+            "Crowd management challenges at major pilgrimage and cultural sports venues (e.g., Jallikattu and Sabarimala)."
         ],
-        "conclusion": "Sankranthi/Pongal 2027 is projected to deliver robust economic and cultural momentum across the majority of South India. Driven by favorable agricultural harvests and strong consumer confidence in Andhra Pradesh, Telangana, Tamil Nadu, and Karnataka, businesses across retail, wholesale, agriculture, and tourism sectors are well-positioned for strong performance. Kerala remains an isolated exception where regional traditions defer festival commercial focus to other periods."
+        "conclusion": "Sankranthi/Pongal 2027 is projected to record robust cultural participation, healthy retail business expansion, and favorable agricultural harvest arrivals across South India, led primarily by Tamil Nadu, Andhra Pradesh, Telangana, and Karnataka."
     }
 }

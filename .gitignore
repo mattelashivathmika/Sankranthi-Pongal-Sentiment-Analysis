@@ -1,22 +1,28 @@
 
-# Python environment
+# Python virtual environments
 venv/
-sankranti_env/
-__pycache__/
-*.pyc
+.venv/
 
-# Secret API keys
+# Environment variables and API keys
 .env
 .env.*
 !.env.example
 
-# Editor and system files
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Editor and operating system files
 .vscode/
 .DS_Store
 Thumbs.db
 
 # Temporary files
 *.log
-# Testing scripts
+
+# Testing and learning scripts
 test_*.py
 simple_tut.py
+# Local backup files
+festival_sentiment_results_backup.json
+festival_sentiment_results_backup.csv
